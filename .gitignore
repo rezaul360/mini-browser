@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+
+# Electron-specific
+dist/
+release/
+out/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs and Debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+
+# Scrcpy & ADB (যেহেতু এগুলো আপনার লোকাল ডাউনলোডের অংশ)
+# আপনি চাইলে এগুলো বাদ দিতে পারেন যাতে রিপোজিটরিতে ভারী ফাইল আপলোড না হয়
+scrcpy-win64-v4.0/
+
+# IDE files
+.vscode/
+.idea/
